@@ -1,0 +1,11 @@
+MongoDB Version (Frontend):
+https://mailguard-pi.vercel.app
+
+PostgreSQL Version (Frontend):
+https://spam-detection-blond.vercel.app
+
+GitHub Repository:
+https://github.com/K-Bharath-2006/Spam-Detection/tree/main
+
+Railway Backend:
+https://railway.com/project/451a1494-f95c-41b3-9090-dc7f22f95ed2/service/5c510742-9c1a-435f-a26d-423cd05d1c02?environmentId=b89f3b41-5597-4685-874a-d4ba7ef85cf8
